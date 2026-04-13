@@ -1,0 +1,40 @@
+.chartWrap {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 18px 20px 12px;
+}
+
+.chartTitle {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 14px;
+}
+
+.tooltip {
+  background: var(--surface-2);
+  border: 1px solid var(--border-bright);
+  padding: 10px 14px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+}
+
+.ttLabel {
+  color: var(--text-muted);
+  margin-bottom: 6px;
+  font-size: 10px;
+  letter-spacing: 0.06em;
+}
+
+.ttRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.ttVal {
+  color: var(--text);
+  font-weight: 500;
+}
